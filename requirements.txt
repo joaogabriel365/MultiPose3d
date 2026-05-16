@@ -1,0 +1,8 @@
+easydict==1.13
+matplotlib==3.10.8
+numpy==2.4.2
+opencv_python==4.10.0.84
+torch==2.5.0
+torchvision==0.20.0
+tqdm==4.66.5
+ultralytics==8.4.11
