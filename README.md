@@ -1,5 +1,4 @@
 # MultiPose3D
-<<<<<<< HEAD
 
 Assessing multiple construction workers' physical fatigue risks in 3D space
 
@@ -85,8 +84,3 @@ If you use this repository, please cite:
    publisher = {Elsevier}
 }
 ~~~
-=======
-Assessing multiple construction workers' physical fatigue risks in 3D space
-
-**We will release the code once our paper is published**
->>>>>>> d743df6f0b89743d6bdb0895dbbde16e9e67f4e9
